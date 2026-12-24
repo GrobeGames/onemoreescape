@@ -68,7 +68,7 @@
     "name": "Grobe Games LLC",
     "url": "https://grobegames.com/"
   }
-}</script></head><body><a class="skip" href="#main">Skip to content</a>
+}</script><link rel="stylesheet" href="../crew.css"><script defer src="../crew.js"></script></head><body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="../"><img class="identity" src="../media/ome-open.webp" width="1000" height="560" alt="One More Escape"></a>
 <button class="menu" aria-controls="nav" aria-expanded="false">Menu</button><nav id="nav"><a href="../#escapes">The escapes</a><a href="../#play">How to play</a><a href="../escape-rooms/#game-night">Game night</a><a href="../#try">Try a puzzle</a><a href="../support/">Support</a></nav>
 <a class="studio" href="https://grobegames.com/">Grobe Games <span aria-hidden="true">↗</span></a></div></header><main id="main" class="wrap guide"><div class="guide-intro">
@@ -95,7 +95,7 @@
 </div></section>
 <section class="night" id="game-night" aria-labelledby="night-title">
   <div class="night-scene">
-    <img src="../media/game-night.webp" width="1536" height="1024" loading="lazy" alt="Three friends gathered around a TV showing Blackpine station. One holds the phone.">
+    <img srcset="../media/couch.webp 900w, ../media/game-night.webp 1536w" sizes="(max-width: 740px) 100vw, 65vw" src="../media/game-night.webp" width="1536" height="1024" loading="lazy" alt="Three friends gathered around a TV showing Blackpine station. One holds the phone.">
     <div>
       <div class="eyebrow">Family game night</div>
       <h2 id="night-title">How to play an escape room <em>at home on your TV</em></h2>
@@ -105,7 +105,7 @@
   <div class="night-plan">
     <div class="connect">
       <h3>How will you play?</h3>
-      <p>Try the free station locker tonight in your browser. The six full rooms arrive in early 2027.</p>
+      <p>Choose a room and tap <strong>Invite your crew</strong> to share a preview. Try the free station locker tonight in your browser. The six full rooms arrive in early 2027.</p>
       <fieldset>
         <legend class="sr">Choose your setup</legend>
         <input id="apple" type="radio" name="setup" checked><label for="apple">iPhone or iPad</label>
@@ -131,33 +131,53 @@
   <div class="night-action"><a class="gold" href="../#try">Try the free locker puzzle →</a><a href="#choose">Compare the six rooms ↑</a></div>
 </section>
 <section class="guide-room" id="blackpine">
-<div class="window"><img loading="lazy" src="../media/rail.webp" alt="Snow blows across the empty platform at Blackpine station." style="object-position:59% center"><img loading="lazy" class="guide-logo" src="../media/titles/rail.webp" alt=""></div>
+<div class="window"><img loading="lazy" src="../media/panels/rail.webp" alt="Snow blows across the empty platform at Blackpine station." style="object-position:59% center"><img loading="lazy" class="guide-logo" src="../media/marks/rail.webp" alt=""></div>
 <div><div class="eyebrow">Railway mystery · A little tricky</div><h2>Last Train from Blackpine</h2><p>Snow has buried the only road out of Blackpine. Somewhere up the pass, a train is climbing toward you. But the signal is dark, and the ticket window is empty.</p>
 <p><strong>Your goal</strong> &nbsp; Bring the station back to life and signal the last train to stop for you.</p><p class="pick">For the friend who wants to know what makes the machinery tick.</p>
-<a class="plain" href="../#room-rail" aria-label="Preview Last Train from Blackpine">Watch this room’s preview →</a></div></section>
+<div class="guide-actions"><a class="plain" href="../#room-rail" aria-label="Preview Last Train from Blackpine">Watch this room’s preview →</a><button type="button" class="crew-trigger" hidden data-crew="rail" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7M3 19l6-7m12 7-6-7"/></svg>Invite your crew</button></div></div></section>
 <section class="guide-room" id="summer-1988">
-<div class="window"><img loading="lazy" src="../media/summer.webp" alt="A television flickers in a bedroom set up for a sleepover." style="object-position:78% center"><img loading="lazy" class="guide-logo" src="../media/titles/summer.webp" alt=""></div>
+<div class="window"><img loading="lazy" src="../media/panels/summer.webp" alt="A television flickers in a bedroom set up for a sleepover." style="object-position:78% center"><img loading="lazy" class="guide-logo" src="../media/marks/summer.webp" alt=""></div>
 <div><div class="eyebrow">Retro sleepover · An easy ride</div><h2>Summer 1988</h2><p>It’s the midnight premiere of Star Circuit. The sleeping bags are out, the popcorn is hot, and somebody hooked up the game console. Now the only thing on TV is snow.</p>
 <p><strong>Your goal</strong> &nbsp; Untangle the bedroom electronics and get the movie channel back for your friends.</p><p class="pick">An easy first pick for anyone who remembers tuning a TV by hand.</p>
-<a class="plain" href="../#room-summer" aria-label="Preview Summer 1988">Watch this room’s preview →</a></div></section>
+<div class="guide-actions"><a class="plain" href="../#room-summer" aria-label="Preview Summer 1988">Watch this room’s preview →</a><button type="button" class="crew-trigger" hidden data-crew="summer" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7M3 19l6-7m12 7-6-7"/></svg>Invite your crew</button></div></div></section>
 <section class="guide-room" id="river">
-<div class="window"><img loading="lazy" src="../media/river.webp" alt="A lantern glows beside a red canoe. The lookout is lit across the water." style="object-position:74% center"><img loading="lazy" class="guide-logo" src="../media/titles/river.webp" alt=""></div>
+<div class="window"><img loading="lazy" src="../media/panels/river.webp" alt="A lantern glows beside a red canoe. The lookout is lit across the water." style="object-position:74% center"><img loading="lazy" class="guide-logo" src="../media/marks/river.webp" alt=""></div>
 <div><div class="eyebrow">Wilderness rescue · Gentle waters</div><h2>When the River Goes Quiet</h2><p>The ranger missed the evening radio call. There’s still a light in the lookout across the valley, but the campers haven’t come home. A canoe knocks against the dock.</p>
 <p><strong>Your goal</strong> &nbsp; Trace the ranger’s route and work out which shore to send the rescue canoe to.</p><p class="pick">For quiet observers who like to linger over a landscape.</p>
-<a class="plain" href="../#room-river" aria-label="Preview When the River Goes Quiet">Watch this room’s preview →</a></div></section>
+<div class="guide-actions"><a class="plain" href="../#room-river" aria-label="Preview When the River Goes Quiet">Watch this room’s preview →</a><button type="button" class="crew-trigger" hidden data-crew="river" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7M3 19l6-7m12 7-6-7"/></svg>Invite your crew</button></div></div></section>
 <section class="guide-room" id="captain">
-<div class="window"><img loading="lazy" src="../media/tide.webp" alt="A ship sits in moonlight beyond a sea cave and an old chest." style="object-position:77% center"><img loading="lazy" class="guide-logo" src="../media/titles/tide.webp" alt=""></div>
+<div class="window"><img loading="lazy" src="../media/panels/tide.webp" alt="A ship sits in moonlight beyond a sea cave and an old chest." style="object-position:77% center"><img loading="lazy" class="guide-logo" src="../media/marks/tide.webp" alt=""></div>
 <div><div class="eyebrow">Pirate treasure · Choppy waters</div><h2>The Captain’s Last Tide</h2><p>The captain hid her crew’s fortune in a cove that disappears at high tide. Her chart has one peculiar instruction. “Dig six feet up.”</p>
 <p><strong>Your goal</strong> &nbsp; Read the changing shoreline and find the treasure the captain left behind.</p><p class="pick">For a group that likes arguing about what a cryptic clue could mean.</p>
-<a class="plain" href="../#room-tide" aria-label="Preview The Captain’s Last Tide">Watch this room’s preview →</a></div></section>
+<div class="guide-actions"><a class="plain" href="../#room-tide" aria-label="Preview The Captain’s Last Tide">Watch this room’s preview →</a><button type="button" class="crew-trigger" hidden data-crew="tide" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7M3 19l6-7m12 7-6-7"/></svg>Invite your crew</button></div></div></section>
 <section class="guide-room" id="portrait">
-<div class="window"><img loading="lazy" src="../media/house.webp" alt="A silver figure passes beneath a chandelier in an empty ballroom." style="object-position:66% center"><img loading="lazy" class="guide-logo" src="../media/titles/house.webp" alt=""></div>
+<div class="window"><img loading="lazy" src="../media/panels/house.webp" alt="A silver figure passes beneath a chandelier in an empty ballroom." style="object-position:66% center"><img loading="lazy" class="guide-logo" src="../media/marks/house.webp" alt=""></div>
 <div><div class="eyebrow">Haunted mansion · A few goosebumps</div><h2>The Midnight Portrait</h2><p>Every December, the lights come on in an empty mansion. Music drifts out of the ballroom. For a hundred years, its ghostly guests have tried to sit for one family photograph.</p>
 <p><strong>Your goal</strong> &nbsp; Find the missing guests and bring the whole family together for a single portrait.</p><p class="pick">For a spooky evening with a ghost story at its heart.</p>
-<a class="plain" href="../#room-house" aria-label="Preview The Midnight Portrait">Watch this room’s preview →</a></div></section>
+<div class="guide-actions"><a class="plain" href="../#room-house" aria-label="Preview The Midnight Portrait">Watch this room’s preview →</a><button type="button" class="crew-trigger" hidden data-crew="house" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7M3 19l6-7m12 7-6-7"/></svg>Invite your crew</button></div></div></section>
 <section class="guide-room" id="chime">
-<div class="window"><img loading="lazy" src="../media/hotel.webp" alt="A brass bell and velvet case rest on the hotel desk beneath a clock." style="object-position:64% center"><img loading="lazy" class="guide-logo" src="../media/titles/hotel.webp" alt=""></div>
+<div class="window"><img loading="lazy" src="../media/panels/hotel.webp" alt="A brass bell and velvet case rest on the hotel desk beneath a clock." style="object-position:64% center"><img loading="lazy" class="guide-logo" src="../media/marks/hotel.webp" alt=""></div>
 <div><div class="eyebrow">Hotel whodunit · Master detective</div><h2>The Thirteenth Chime</h2><p>At a lakeside hotel, a jewel has vanished from the charity auction. Four guests can account for every minute of the evening. Then the lobby clock strikes thirteen.</p>
 <p><strong>Your goal</strong> &nbsp; Test the four alibis and identify the thief before the next jewel goes on display.</p><p class="pick">For detectives who like comparing stories and spotting contradictions.</p>
-<a class="plain" href="../#room-hotel" aria-label="Preview The Thirteenth Chime">Watch this room’s preview →</a></div></section>
-<div class="guide-links guide-back"><a href="#choose">Compare rooms ↑</a><a href="#game-night">Game night setup ↑</a></div></main><footer><div class="wrap"><a class="brand" href="../"><img class="identity" src="../media/ome-open.webp" width="1000" height="560" alt="One More Escape"></a><nav><a href="../escape-rooms/">Room guide</a><a href="../#our-story">Our story</a><a href="../support/">Support</a><a href="../privacy/">Privacy policy</a><a href="https://grobegames.com/">Grobe Games ↗</a></nav></div><div class="wrap fine"><span>© 2026 Grobe Games LLC</span><span>Coming early 2027 · iOS &amp; Android</span></div></footer></body></html>
+<div class="guide-actions"><a class="plain" href="../#room-hotel" aria-label="Preview The Thirteenth Chime">Watch this room’s preview →</a><button type="button" class="crew-trigger" hidden data-crew="hotel" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7M3 19l6-7m12 7-6-7"/></svg>Invite your crew</button></div></div></section>
+<div class="guide-links guide-back"><a href="#choose">Compare rooms ↑</a><a href="#game-night">Game night setup ↑</a></div></main><footer><div class="wrap"><a class="brand" href="../"><img class="identity" src="../media/ome-open.webp" width="1000" height="560" alt="One More Escape"></a><nav><a href="../escape-rooms/">Room guide</a><a href="../#our-story">Our story</a><a href="../support/">Support</a><a href="../privacy/">Privacy policy</a><a href="https://grobegames.com/">Grobe Games ↗</a></nav></div><div class="wrap fine"><span>© 2026 Grobe Games LLC</span><span>Coming early 2027 · iOS &amp; Android</span></div></footer><dialog id="crew" aria-labelledby="crew-title">
+  <form method="dialog"><button class="close" aria-label="Close invitation">×</button></form>
+  <div class="crew-head"><h2 id="crew-title">Invite <em>your crew</em></h2>
+    <div class="crew-switch"><button aria-label="Previous invitation" data-step="-1">←</button><button aria-label="Next invitation" data-step="1">→</button></div>
+  </div>
+  <div class="admission">
+    <img id="crew-card" width="1200" height="630" alt="">
+    <div class="stub">
+      <div class="stub-copy"><small>One More Escape &nbsp; ✦ &nbsp; Coming early 2027</small><p id="crew-note" aria-live="polite"></p></div>
+      <div class="stub-end" aria-hidden="true"><span class="barcode"></span><span id="crew-code"></span></div>
+    </div>
+  </div>
+  <div class="crew-actions">
+    <button class="gold" id="send-crew"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M6 10H3v11h18V10h-3"/></svg><span>Share invite</span></button>
+    <button id="copy-crew"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 15l6-6m-5-1 4-4a4.24 4.24 0 0 1 6 6l-4 4m-2 2-4 4a4.24 4.24 0 0 1-6-6l4-4"/></svg>Copy link</button>
+  </div>
+  <div class="crew-links"><a id="guest-view">Open as guest ↗</a><a id="save-card" download>Save card ↓</a></div>
+  <div id="crew-feedback" role="status"></div>
+  <textarea id="crew-manual" readonly rows="4" aria-label="Invitation to copy" hidden></textarea>
+</dialog>
+</body></html>

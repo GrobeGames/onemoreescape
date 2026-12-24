@@ -1,0 +1,67 @@
+/* A printed game-night pass. Shared by the sender and guest views. */
+.crew-trigger{display:inline-flex;align-items:center;gap:9px;color:#ffdfaa;font-weight:650;font-size:15px;min-height:44px;border:1px solid #dbad675c;border-radius:6px;padding:0 15px;background:#dbad670a}
+.crew-trigger:hover,#copy-crew:hover,.crew-switch button:hover{background:#f4cf881b;border-color:var(--gold)}
+.crew-trigger svg{flex:none}
+.storyLabel,.guide-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px}
+.guide-actions{justify-content:flex-start;margin-top:15px;gap:10px 23px}
+#crew{border-radius:14px;border:1px solid #dfbf875e;width:min(93vw,655px);background:linear-gradient(138deg,#182c37,#0b1b25 47%,#0b171f);padding:23px 30px 19px;box-shadow:0 18px 90px #000b}
+#crew::backdrop{background:#01090fcd;backdrop-filter:blur(7px)}
+#crew .close{top:22px;right:25px;background:transparent;color:var(--ice);width:43px;height:43px}
+.crew-head,.crew-switch,.crew-links,.crew-actions,.crew-actions>*,.stub,.guest-actions{display:flex;align-items:center}
+.crew-head{justify-content:space-between;gap:8px;padding-right:50px;margin-bottom:20px}
+.crew-head h2{font-size:43px;margin:0}
+.crew-switch{gap:6px}
+.crew-switch button{width:43px;height:43px;color:var(--gold);border:1px solid #f4cf8844;border-radius:50%;font-size:21px;line-height:1}
+.admission{filter:drop-shadow(0 9px 10px #0005)}
+.admission img{width:100%;height:auto;aspect-ratio:1200/630;border-radius:7px 7px 0 0;background:#09131b}
+.stub{padding:0 18px;background:repeating-linear-gradient(43deg,#8f651307 0 1px,transparent 1px 4px),linear-gradient(100deg,#f2d499,#fff1cd 38%,#f4d9a6);color:#271e14;border-radius:0 0 6px 6px;border-top:1px dashed #b88340;mask:radial-gradient(circle at left top,transparent 8px,#000 9px) left/51% 100% no-repeat,radial-gradient(circle at right top,transparent 8px,#000 9px) right/51% 100% no-repeat}
+.stub small,.stub-end{font:700 10px/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:#774219}
+.stub-copy{flex:1;padding:16px 12px 18px 2px}
+#crew .stub-copy p{font:normal 21px/1.18 var(--serif);color:#271e14;margin:5px 0 0;text-wrap:pretty}
+.stub-end{align-self:stretch;border-left:1px dashed #9a734e;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;width:21%;padding-left:14px}
+.barcode{height:32px;width:100%;background:repeating-linear-gradient(90deg,#51381d 0 1px,transparent 1px 3px,#51381d 3px 6px,transparent 6px 7px,#51381d 7px 9px,transparent 9px 12px,#51381d 12px 13px,transparent 13px 14px,#51381d 14px 18px,transparent 18px 20px,#51381d 20px 21px,transparent 21px 24px)}
+.crew-actions{gap:12px;margin:22px 0 10px}
+.crew-actions>*{justify-content:center;gap:10px;flex:1;min-height:51px;border-radius:5px;font-weight:700;padding:0}
+#copy-crew{color:var(--gold);border:1px solid #f4cf8888}
+.crew-links{justify-content:center;gap:28px}
+.crew-links a{font-weight:550;font-size:14px;padding:10px 0;color:var(--ice);text-decoration:underline;text-decoration-color:#f4cf8866}
+.crew-links a:hover{color:var(--gold)}
+#crew-feedback{font-size:13px;color:var(--ice);text-align:center}
+#crew-feedback:not(:empty){padding:7px 0 0}
+#crew-manual{width:100%;margin-top:10px;font:15px/1.4 var(--sans);background:#020a10;border:1px solid var(--line);padding:8px;color:var(--ivory)}
+@media(prefers-reduced-motion:no-preference){#crew[open]{animation:unseal .25s ease-out}@keyframes unseal{from{opacity:0;transform:translateY(14px) rotate(-1deg)}}}
+@media(max-width:580px){
+ #crew{padding:16px 14px 13px;width:95vw}
+ #crew .close{right:5px;top:15px;width:36px;height:37px}
+ .crew-head{padding-right:30px;margin-bottom:14px}
+ .crew-head h2{font-size:clamp(24px,7.4vw,37px)}
+ .crew-switch{gap:4px}.crew-switch button{height:37px;width:37px;font-size:18px}
+ .crew-actions{gap:8px;margin:16px 0 6px}.crew-actions>*{font-size:14px;gap:6px}
+ .stub{padding:0 13px}.stub-end{display:none}.stub-copy{padding:12px 0}
+ .stub small{font-size:9px}#crew .stub-copy p{font-size:19px}
+ .storyLabel .eyebrow:before{display:none}.storyLabel .eyebrow{font-size:9px;letter-spacing:.1em}
+ .crew-trigger{font-size:14px;padding:0 11px}
+}
+.guest{position:relative;isolation:isolate;min-height:100svh;display:grid;align-content:center}
+.guest:before,.guest:after{content:"";position:absolute;inset:0;z-index:-1}
+.guest:before{background:var(--room) center/cover;opacity:.26}
+.guest:after{background:linear-gradient(#081319aa,transparent 36%,#081319 98%);backdrop-filter:blur(13px)}
+.guest main{padding:32px 0;max-width:1380px;width:90vw;margin:auto}
+.guest-brand{display:block;width:clamp(145px,15vw,220px);margin:0 auto 5vh}
+.guest-brand img,.guest-art img{height:auto;width:100%}
+.guest-art{transform:rotate(-3deg);border-radius:7px;overflow:hidden;box-shadow:0 22px 50px #0009,0 0 0 1px #ffd0895e}
+.guest-inner{display:grid;grid-template-columns:1.14fr 1fr;gap:6%;align-items:center}
+.guest h1{font-size:clamp(52px,5vw,86px);text-wrap:balance;line-height:.99;margin:18px 0 20px}
+.guest-hook{font:italic clamp(24px,2.1vw,33px)/1.18 var(--serif);color:var(--gold);margin:0 0 15px;text-wrap:pretty}
+.guest-hook+p{color:#d9e5ec;max-width:47ch;text-wrap:pretty}
+.guest-actions{gap:12px 24px;flex-wrap:wrap;margin-top:26px}
+.guest-foot{display:flex;align-items:center;justify-content:center;gap:8px 22px;margin:7vh 0 0;padding-top:20px;border-top:1px solid var(--line);color:var(--gold);font-size:15px}
+.guest-foot a{padding:10px 0;text-decoration:underline;text-decoration-color:#f4cf8866}
+@media(max-width:950px){
+ .guest main{max-width:595px;padding:18px 0 32px}.guest-inner{display:block;text-align:center}
+ .guest-brand{margin-bottom:24px;width:138px}.guest-art{transform:rotate(-2deg);margin:0 3% 32px}
+ .guest .eyebrow{justify-content:center;font-size:10px}.guest .eyebrow:before{display:none}
+ .guest h1{font-size:clamp(39px,8.5vw,60px);margin:10px 0 15px}
+ .guest-hook+p{margin:auto;font-size:15px}.guest-actions{justify-content:center;margin-top:18px}
+ .guest-foot{font-size:13px;gap:10px;margin-top:26px;flex-wrap:wrap}
+}
