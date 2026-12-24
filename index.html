@@ -1,0 +1,183 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#081319"><meta name="description" content="Coming early 2027 to iOS and Android. Preview six virtual escape rooms for solo play or game night. Try the free station locker puzzle now.">
+<link rel="icon" href="media/door.png" type="image/png">
+<link rel="canonical" href="https://grobegames.github.io/onemoreescape/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grobegames.github.io/onemoreescape/">
+<meta property="og:title" content="One More Escape · Escape rooms at home">
+<meta property="og:description" content="Coming early 2027 to iOS and Android. Preview six virtual escape rooms for solo play or game night. Try the free station locker puzzle now.">
+<meta property="og:image" content="https://grobegames.github.io/onemoreescape/media/share.jpg">
+<meta property="og:image:alt" content="One More Escape. Stay in. Escape together. Snow falls at Blackpine station.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"><script src="stories.js" defer></script><script src="golden-threshold.js" defer></script><script src="app.js" defer></script><title>One More Escape | Escape Room Games at Home</title><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://grobegames.com/#studio",
+      "name": "Grobe Games LLC",
+      "url": "https://grobegames.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://grobegames.github.io/onemoreescape/#website",
+      "url": "https://grobegames.github.io/onemoreescape/",
+      "name": "One More Escape",
+      "publisher": {
+        "@id": "https://grobegames.com/#studio"
+      }
+    },
+    {
+      "@type": "VideoGame",
+      "@id": "https://grobegames.github.io/onemoreescape/#game",
+      "name": "One More Escape",
+      "url": "https://grobegames.github.io/onemoreescape/",
+      "image": "https://grobegames.github.io/onemoreescape/media/share.jpg",
+      "logo": "https://grobegames.github.io/onemoreescape/media/ome-open.webp",
+      "genre": [
+        "Puzzle",
+        "Escape room"
+      ],
+      "gamePlatform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Six virtual escape rooms for solo play or game night on one phone. Coming early 2027 to iOS and Android.",
+      "publisher": {
+        "@id": "https://grobegames.com/#studio"
+      }
+    }
+  ]
+}</script></head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a href="./" class="launch" aria-label="One More Escape home, coming early 2027"><img alt="" width="46" height="46" src="media/door.png">Coming early 2027</a>
+<button class="menu" aria-controls="nav" aria-expanded="false">Menu</button><nav id="nav"><a href="#escapes">The escapes</a><a href="#play">How to play</a><a href="#try">Try a puzzle</a><a href="support/">Support</a></nav>
+<a class="studio" href="https://grobegames.com/">Grobe Games <span aria-hidden="true">↗</span></a></div></header>
+<main id="main">
+<section class="hero">
+<div class="backdrop"><video muted loop playsinline poster="media/rail.webp" preload="none" aria-hidden="true" id="snow" data-src="media/rail.mp4"></video></div>
+<div class="wrap lead">
+<div class="headline">
+<button type="button" id="threshold" aria-label="Replay the One More Escape logo animation" data-phase="still" disabled>
+  <img src="media/ome-closed.webp" alt="One More Escape" width="1000" height="560" fetchpriority="high">
+  <canvas width="1000" height="560" aria-hidden="true" hidden></canvas>
+</button>
+<h1><span class="sr">One More Escape. </span>Stay in. <em>Escape together.</em></h1>
+<p>Play solo on your phone or gather friends and family around the TV. One person holds the phone. Anyone can spot the clue.</p>
+<div class="actions"><button class="gold" id="watch"><svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 2.4v15.2L17 10Z"/></svg> Watch the trailer <small>0:45</small></button><a class="plain" href="#escapes">Explore the escapes <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<div class="release">Six escape rooms &nbsp; · &nbsp; iOS &amp; Android</div></div>
+</div>
+<div class="wrap caption"><span aria-hidden="true" class="glint">✦</span> Last Train from Blackpine <button id="motion" aria-label="Pause background video" hidden><span>Ⅱ</span></button></div>
+</section>
+<section id="play" class="wrap together">
+<div class="couch"><img src="media/game-night.webp" alt="Three friends sharing the snowy Blackpine station from a phone to their TV." width="1536" height="1024"></div>
+<div class="copy"><div class="eyebrow">How to play</div><h2>One phone.<br><em>Everyone’s a detective.</em></h2>
+<div class="modes" role="group" aria-label="Ways to play"><button aria-pressed="true" data-mode="tv">On the TV</button><button aria-pressed="false" data-mode="friends">Pass the phone</button><button aria-pressed="false" data-mode="solo">Play solo</button></div>
+<div id="ways" aria-live="polite">
+<div id="tv"><p>Mirror your phone to a compatible TV. You tap to look around the station. Someone on the couch says, “Wait. Go back to that window.”</p><p>Test their theory. Pass the phone. See who figures it out first.</p><a class="plain" href="support/#tv">Screen mirroring guide <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<div id="friends" hidden><p>Start an escape on one phone. One person explores while the others watch for details. Hand it over when a friend has a hunch.</p><p>Try the station locker below. Ask one person to look for clues while another works out the order.</p><a class="plain" href="#try">Try the locker <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<div id="solo" hidden><p>Put on headphones. Follow the clues in your own order, linger over a detail or just listen to the river.</p><p>No countdown. Take the evening to yourself. A hint is there when you want one.</p><a class="plain" href="#escapes">Choose your mystery <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+</div></div></section>
+<section id="escapes" class="wrap">
+<div class="eyebrow">Room previews · Coming early 2027</div><h2>Where to <em>tonight?</em></h2>
+<div class="invitation-line"><p>Open an escape to step inside its story. Look closely for little glints of gold.</p><a class="plain count" href="#try">Station locker · <span>0 / 4</span></a></div>
+<div class="gallery"></div>
+<div class="paths"><a href="escape-rooms/">Compare all six escape rooms →</a></div>
+<noscript><style>#try,#watch,.invitation-line,.modes{display:none}</style><p>Open the room guide for every mystery. The station locker needs JavaScript.</p></noscript>
+</section>
+<section class="try" id="try"><div class="wrap">
+<div class="riddle"><div class="eyebrow">A mystery hidden on this page</div><h2>The station <em>locker</em></h2>
+<p>The last passenger left a note tucked under the latch. Four numbered stamps are missing. Find them in the <a href="#escapes">escape previews</a> by tapping the glints of gold.</p>
+<blockquote>“The portrait comes two places after the bell. The ship never touches the bell. The screen comes before the ship.”</blockquote>
+<p class="muted">Use each stamp once. Read the numbers from left to right, then set the lock.</p>
+<details class="hint"><summary>Need a hint?</summary><p id="nudge"></p><button id="hint-more" class="plain">Another hint →</button></details>
+</div>
+<div class="lock">
+<div class="serial">Blackpine &nbsp; ◆ &nbsp; Left luggage</div>
+<div class="book" aria-label="Stamp book"></div>
+<p id="answer" role="status"></p>
+<div class="dials" role="group" aria-label="Four-digit combination"></div>
+<div id="ticket" hidden><button id="reward" aria-haspopup="dialog" aria-controls="letter">
+<svg width="48" height="48" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+<path d="M5 23L28 6l23 17v27H5Z" fill="#ecd090"/><path d="M12 29V14h32v15" fill="#fffae9"/><path d="M5 23l23 16 23-16M5 50l17-15m12 0 17 15"/><circle cx="28" cy="37" r="6" fill="#a53720" stroke="#85351c"/><path d="M28 18q0 6 6 6-6 0-6 6 0-6-6-6 6 0 6-6" fill="#8b4d19" stroke="none"/></svg>
+<b>Read Our<br>Family’s Note</b><i aria-hidden="true">→</i></button></div>
+<button id="unlock" class="gold">Try the lock <span aria-hidden="true">→</span></button>
+<a class="plain find" href="#escapes">Find the stamps ↑</a>
+</div></div></section>
+<section class="wrap answers" id="questions">
+  <div><div class="eyebrow">Before you play</div><h2>Escape rooms <em>at home</em></h2>
+    <p>One More Escape is a collection of six virtual escape rooms by Grobe Games for iOS and Android. The mobile game is coming early 2027.</p>
+    <a class="plain" href="escape-rooms/">Explore the room guide →</a>
+  </div>
+  <div>
+    <h3>Can I play an escape room by myself?</h3>
+    <p>Yes. Solve the mysteries solo on one phone, at your own pace. There’s no countdown.</p>
+    <h3>Can friends play together on a TV?</h3>
+    <p>Gather around one phone or <a href="support/#tv">mirror it to a compatible TV</a>. One person controls the phone and anyone can spot a clue.</p>
+    <h3>Can I try a puzzle before launch?</h3>
+    <p>Yes. Hunt for hidden stamps in the room previews and use them to open the <a href="#try">station locker</a> for free. You don’t need to install anything or sign up.</p>
+  </div>
+</section>
+</main>
+<dialog id="theater" aria-labelledby="filmname"><form method="dialog"><button class="close" aria-label="Close trailer">×</button></form><h2 id="filmname">One More Escape <em>· Concept trailer</em></h2><video playsinline controls preload="none" poster="media/rail.webp" id="teaser" aria-label="An escape room at home, with instrumental music" src="media/teaser.mp4"></video><details><summary>Video description</summary><p>“Escape rooms at your fingertips. Anytime.” Friends mirror the station onto their TV. A solo player explores a bedroom on a phone overlooking the city. “Six escape rooms. Which one first?” Music carries us through Blackpine station, a 1988 sleepover, a quiet river, a pirate cove, a haunted ballroom and a hotel lobby. A door opens. “More escapes on the way.” The golden door of the One More Escape logo opens, scattering sparks, then closes. Coming early 2027 to iOS and Android.</p></details></dialog>
+<dialog id="storyview" aria-labelledby="storyTitle">
+<form method="dialog"><button class="close" aria-label="Close preview" autofocus>×</button></form>
+<div class="feature">
+<div class="filmstrip"><video muted loop playsinline id="scene" preload="none"></video>
+<button id="glint" hidden><span aria-hidden="true">✦</span></button>
+</div><div id="wordmark"></div>
+<button id="roomMotion" aria-label="Pause scene">Ⅱ</button>
+</div>
+<div class="storyInfo">
+<div class="eyebrow" id="flavor"></div>
+<h2 id="storyTitle" class="sr" aria-live="polite"></h2>
+<div class="brief"><p id="hook"></p><div><strong id="mission"></strong><p id="goal"></p></div></div>
+<div class="discovery" role="status"></div>
+<div class="storyControls"><button class="plain" id="previous">← Previous</button><button class="plain count" id="toLock">Locker · <span>0 / 4</span></button><button class="plain" id="next">Next escape <span aria-hidden="true">→</span></button></div>
+</div></dialog>
+<dialog id="letter" aria-labelledby="congrats">
+  <form method="dialog"><button class="close" aria-label="Close family letter" autofocus>×</button></form>
+  <div class="keepsake">
+    <div class="postcard">
+      <span class="stationery">Blackpine Railway</span>
+      <div>
+        <span class="stationery">✦ &nbsp; Congratulations &nbsp; ✦</span>
+        <h2 id="congrats">You cracked<br><em>the locker!</em></h2>
+        <p>The last train is pulling in.<br>We saved you a window seat.</p>
+      </div>
+    </div>
+    <div class="mail">
+      <article class="letter-body">
+        <div class="masthead"><img src="media/bears.webp" alt="Grobe Games" width="132" height="69" loading="lazy"></div>
+        <h3>A note from our family</h3>
+        <p>Our family loves escape rooms. If you found this note, we have a feeling you do, too.</p>
+        <p>Our favorite part is the second before the lock clicks. Someone says, “Wait, try it the other way.” Everyone leans in. Then it opens, and we’re already asking if there’s time for one more room.</p>
+        <p>That’s why we made <i>One More Escape.</i> We wanted to bring that moment home. Whether you’ve got the whole couch to yourself or everyone’s shouting out ideas, we hope you love playing it.</p>
+        <p class="signature">The Grobe Games family</p>
+        <div class="letter-foot"><span>Grobe Games LLC</span><span aria-hidden="true">✦</span><span>grobegames.com</span></div>
+      </article>
+      <details class="library">
+        <summary>More from Grobe Games</summary>
+        <div class="catalog">
+          <p>We’re a father-daughter team who love making puzzles. Here are two more games to try.</p>
+          <div class="shelf">
+            <div class="game-link"><img src="media/meadow-icon.webp" alt="" width="52" height="52" loading="lazy">
+              <div><strong>Word Meadow</strong>
+                <a href="https://apps.apple.com/us/app/word-meadow/id6761626767" aria-label="Word Meadow on the App Store" target="_blank" rel="noopener noreferrer">App Store ↗</a>
+                <a href="https://play.google.com/store/apps/details?id=com.grobegames.wordmeadow" aria-label="Word Meadow on Google Play" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
+              </div>
+            </div>
+            <div class="game-link"><img src="media/photon-icon.webp" alt="" width="52" height="52" loading="lazy">
+              <div><strong>Photon Light Quest</strong>
+                <a href="https://apps.apple.com/us/app/photon-light-quest/id6761399241" aria-label="Photon Light Quest on the App Store" target="_blank" rel="noopener noreferrer">App Store ↗</a>
+                <a href="https://play.google.com/store/apps/details?id=com.grobegames.photonquest" aria-label="Photon Light Quest on Google Play" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
+              </div>
+            </div>
+          </div>
+          <a href="https://grobegames.com/games.html" target="_blank" rel="noopener noreferrer">Visit Grobe Games ↗</a>
+        </div>
+      </details>
+      <p class="review-ask">Played one of our games? An honest rating or review on the App Store or Google Play helps other families find us.</p>
+      <form method="dialog" class="signoff"><button>Back to the locker</button></form>
+    </div>
+  </div>
+</dialog>
+<footer><div class="wrap"><a class="brand" href="./"><img class="identity" src="media/ome-open.webp" width="1000" height="560" alt="One More Escape"></a><nav><a href="escape-rooms/">Room guide</a><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="https://grobegames.com/">Grobe Games ↗</a></nav></div><div class="wrap fine"><span>© 2026 Grobe Games LLC</span><span>Coming early 2027 · iOS &amp; Android</span></div></footer></body></html>
