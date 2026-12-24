@@ -15,6 +15,7 @@ img,video{display:block;max-width:100%;object-fit:cover}
 [hidden]{display:none!important}
 .wrap{width:min(86%,1320px);margin:auto}
 .skip{position:fixed;top:-120px;background:var(--night);z-index:5;padding:1em}
+.skip:not(:focus){clip-path:inset(50%)}
 .skip:focus{top:10px;left:10px}
 header{position:absolute;top:0;width:100%;z-index:2}
 .bar,nav,.brand,.actions,.gold,.plain,.caption,.modes,footer .wrap,.studio,.eyebrow{display:flex;align-items:center}
@@ -364,3 +365,96 @@ footer .identity{width:170px;height:auto}
  .bar{height:68px}
 }
 @media(max-width:365px){.launch{letter-spacing:.09em;font-size:12px}.lead .release{letter-spacing:.05em}.lead h1{font-size:7.78vw}}
+
+/* Search M2 · room finder and game night */
+.guide {padding-top:clamp(155px,11vw,175px)}
+.guide-intro {padding-bottom:24px}
+.guide .guide-intro h1{font-size:clamp(44px,5.65vw,84px);margin:18px 0 22px}
+.guide-intro p {max-width:74ch;font-size:clamp(17px,1.45vw,20px);margin-bottom:9px}
+.chooser,.night,.family{padding:clamp(42px,5vw,76px) 0;border-bottom:1px solid var(--line)}
+.chooser{padding-top:34px}
+.chooser h2{font-size:clamp(34px,3.45vw,51px);margin:0 0 22px}
+.room-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.guide .room-index a:not(.gold){
+  display:grid;grid-template-columns:27% 1fr auto;gap:clamp(10px,1.2vw,20px);align-items:center;
+  padding:10px 14px 10px 10px;border:1px solid var(--line);border-radius:7px;
+  background:linear-gradient(115deg,#132832,#0d1b24);text-decoration:none;
+}
+.room-index img{width:100%;height:100%;min-height:94px;border-radius:4px}
+.room-index small{display:block;font-size:10px;line-height:1.35;text-transform:uppercase;font-weight:650;letter-spacing:.1em}
+.room-index strong{font:400 clamp(21px,1.75vw,28px)/1.05 var(--serif);display:block;margin:6px 0 4px;letter-spacing:-.025em;text-wrap:balance}
+.room-index span span{color:var(--ice);font-size:14px;line-height:1.3;display:block}
+.room-index b{font-size:19px;font-weight:400}
+.guide .room-index a:not(.gold):hover{border-color:var(--gold);background:#18313d}
+.guide-back {padding:36px 0 56px}
+.night-scene{position:relative;isolation:isolate;overflow:hidden;border-radius:9px;background:#08131b}
+.night-scene img,.night-scene:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.night-scene img{width:74%;left:auto;object-position:center 48%}
+.night-scene:after{content:"";background:linear-gradient(90deg,#09151f 26%,#09151ff5 32%,#09151fcd 42%,transparent 68%);z-index:-1}
+.night-scene>div{width:51%;padding:clamp(35px,4vw,64px) 0 clamp(35px,4vw,64px) 3%}
+.night h2{font-size:clamp(43px,4.4vw,68px);margin-bottom:22px}
+.night-scene p{max-width:37ch;font-size:clamp(17px,1.44vw,21px);color:#f1eee7;margin:0;text-shadow:0 2px 4px #09131b}
+.night-plan {display:grid;grid-template-columns:1fr 1.15fr;gap:7%;padding:38px 3% 7px}
+.night h3{font-size:clamp(29px,2.6vw,40px);margin-bottom:18px;text-wrap:balance}
+.night ol {counter-reset:plan;list-style:none;padding:0;margin:0}
+.night li{padding-left:45px;position:relative;counter-increment:plan}
+.night li:before{content:counter(plan,decimal-leading-zero);position:absolute;left:0;top:1px;font:italic 24px/1.15 var(--serif);color:var(--gold)}
+.connect fieldset{position:relative;min-width:0;padding:0;margin:0;border:none;display:grid;grid-template-columns:repeat(3,1fr)}
+.connect input{position:absolute;opacity:0;width:1px;height:1px}
+.connect label{border-bottom:1px solid var(--line);min-height:46px;display:grid;place-items:center;color:var(--ice);cursor:pointer;font-size:15px;font-weight:650}
+.connect input:focus-visible+label{outline:2px solid var(--gold);outline-offset:1px}
+.connect input:checked+label{border-color:var(--gold);color:var(--gold);background:linear-gradient(transparent,#f4cf8812)}
+.setup{grid-column:1/-1;padding-top:16px}
+.setup p{display:none;margin:0 0 10px}
+#apple:checked~.setup .apple,#android:checked~.setup .android,#one-phone:checked~.setup .one-phone{display:block}
+#one-phone:checked~.setup .screen-help{display:none}
+.night-action{display:flex;align-items:center;flex-wrap:wrap;gap:20px 30px;margin:18px 3% 0}
+.family-link{display:flex;width:fit-content}
+.family{background:radial-gradient(ellipse at 24% 25%,#422d1da6,transparent 56%),#0a161d}
+.family-inner{display:grid;grid-template-columns:37% 1fr;align-items:center;gap:9%;padding:26px 4%}
+.family figure{background:#ffefd0;color:#483219;padding:13px;transform:rotate(-3deg);box-shadow:0 24px 40px #0006;position:relative}
+.family figure:before{content:"";position:absolute;top:-14px;left:33%;width:34%;height:34px;background:#e8cf94c7;transform:rotate(6deg)}
+.family figure img{width:100%;height:auto}
+.family figcaption{font:italic clamp(14px,1.4vw,20px)/1.35 var(--serif);text-align:center;margin:14px 0 2px}
+.family figcaption span{font-size:12px;margin:0 4px;color:#865b27}
+.family h2{font-size:clamp(46px,4.55vw,74px);margin-bottom:25px}
+.family h2 em{display:block}
+.family p{font-size:clamp(17px,1.32vw,20px);line-height:1.55;color:#e0e4e2;margin:0 0 16px;text-wrap:pretty}
+.family a{color:var(--gold);border-bottom:1px solid #eaca863f}
+.family a:hover{color:white}
+@media(max-width:1160px){
+  .room-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .night-scene>div{width:56%}
+  .night-scene:after{background:linear-gradient(90deg,#09151f 26%,#09151fd6 48%,transparent 80%)}
+  .family-inner{padding-inline:0;gap:7%}
+}
+@media(max-width:890px){
+  .night-plan{grid-template-columns:1fr;gap:34px;padding:30px 0 0}
+  .night-action{margin-inline:0}
+  .family-inner{display:flex;flex-direction:column;gap:44px;max-width:630px}
+  .family figure{width:min(70%,300px)}
+  .night-scene>div {width:65%}
+  .night-scene:after{background:linear-gradient(90deg,#09151f 26%,#09151fc7 58%,transparent 95%)}
+}
+@media(max-width:700px){
+  .room-index{grid-template-columns:1fr;gap:8px}
+  .room-index img{min-height:74px}
+  .guide{padding-top:118px}
+  .guide .guide-intro h1{font-size:clamp(39px,10.4vw,58px)}
+  .guide .room-index a:not(.gold){gap:12px;padding:8px 12px 8px 8px}
+  .room-index small{font-size:9px}
+  .night-scene{margin-inline:-6.82%;border-radius:0}
+  .night-scene img{position:relative;width:100%;height:auto}
+  .night-scene:after{background:linear-gradient(transparent 36vw,#081319 66vw)}
+  .night-scene>div{width:100%;padding:0 6%;margin-top:-8vw}
+  .night h2,.family h2{font-size:clamp(37px,10vw,49px)}
+  .night h3{font-size:30px}
+  .night-action,.night-action a.gold{width:100%;justify-content:center;text-align:center}
+  .night-action a.gold{padding-inline:12px}
+  .night li{padding-left:36px}
+  .connect label{font-size:14px}
+  .family figure{width:81%;padding:9px}
+  .family .eyebrow{font-size:10px;letter-spacing:.11em}
+  .family .eyebrow:before{width:19px}
+}
+@media(min-width:701px) and (max-width:800px){.guide{padding-top:124px}}
