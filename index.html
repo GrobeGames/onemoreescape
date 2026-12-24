@@ -59,8 +59,8 @@
       }
     }
   ]
-}</script></head><body><a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar"><a href="./" class="launch" aria-label="One More Escape home, coming early 2027"><img alt="" width="46" height="46" src="media/door.png">Coming early 2027</a>
+}</script><link rel="stylesheet" href="crew.css"><script defer src="crew.js"></script></head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a href="./" class="launch" aria-label="One More Escape home, coming early 2027"><span class="door-emblem" aria-hidden="true"></span>Coming early 2027</a>
 <button class="menu" aria-controls="nav" aria-expanded="false">Menu</button><nav id="nav"><a href="#escapes">The escapes</a><a href="#play">How to play</a><a href="escape-rooms/#game-night">Game night</a><a href="#try">Try a puzzle</a><a href="support/">Support</a></nav>
 <a class="studio" href="https://grobegames.com/">Grobe Games <span aria-hidden="true">↗</span></a></div></header>
 <main id="main">
@@ -92,7 +92,7 @@
 <div class="eyebrow">Room previews · Coming early 2027</div><h2>Where to <em>tonight?</em></h2>
 <div class="invitation-line"><p>Open an escape to step inside its story. Look closely for little glints of gold.</p><a class="plain count" href="#try">Station locker · <span>0 / 4</span></a></div>
 <div class="gallery"></div>
-<div class="paths"><a href="escape-rooms/">Compare all six escape rooms →</a><a href="escape-rooms/#game-night">How to play on your TV →</a></div>
+<div class="paths"><button type="button" class="crew-trigger" hidden data-crew="rail" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7M3 19l6-7m12 7-6-7"/></svg>Invite your crew</button><a href="escape-rooms/">Compare all six escape rooms →</a><a href="escape-rooms/#game-night">How to play on your TV →</a></div>
 <noscript><style>#try,#watch,.invitation-line,.modes{display:none}</style><p>Open the room guide for every mystery. The station locker needs JavaScript.</p></noscript>
 </section>
 <section class="try" id="try"><div class="wrap">
@@ -123,9 +123,13 @@
     <h3>What can I play right now?</h3>
     <p>The <a href="#try">station locker</a> is a free browser puzzle. Find four stamps in the animated room previews, then use the passenger’s note to work out their order. No download or sign-up required.</p>
     <h3>Can I play an escape room by myself?</h3>
-    <p>Yes. Play at your own pace on a phone or tablet. There’s no countdown.</p>
+    <p>Yes. Play at your own pace on a phone or tablet. There’s no countdown. For a quiet solo mystery, try the <a href="escape-rooms/#river">wilderness rescue</a> and take your time looking across the water.</p>
+    <h3>Which room would you pick for two players?</h3>
+    <p>Try <a href="escape-rooms/#chime">The Thirteenth Chime</a> on a shared phone or tablet. One of you can keep track of the hotel guests’ stories while the other looks for details that don’t fit. Swap roles when you disagree.</p>
     <h3>Can friends play together on a TV?</h3>
     <p>Share a phone or tablet, or <a href="support/#tv">mirror it to a compatible TV</a>. One person taps and anyone can spot a clue.</p>
+    <h3>How do I invite friends to game night?</h3>
+    <p>Open a <a href="#escapes">room preview</a> and choose <strong>Invite your crew</strong>. Send the room link or save the card. You can try the free locker together now and plan which room to play when the app arrives.</p>
     <h3>Which escape room should I try first?</h3>
     <p>For a gentle start, preview <a href="escape-rooms/#summer-1988">Summer 1988</a>. If you like picking apart alibis, head straight for the hotel in <a href="escape-rooms/#chime">The Thirteenth Chime</a>.</p>
   </div>
@@ -158,7 +162,7 @@
 <button id="roomMotion" aria-label="Pause scene">Ⅱ</button>
 </div>
 <div class="storyInfo">
-<div class="eyebrow" id="flavor"></div>
+<div class="storyLabel"><div class="eyebrow" id="flavor"></div><button type="button" class="crew-trigger" hidden data-crew="rail" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7M3 19l6-7m12 7-6-7"/></svg>Invite your crew</button></div>
 <h2 id="storyTitle" class="sr" aria-live="polite"></h2>
 <div class="brief"><p id="hook"></p><div><strong id="mission"></strong><p id="goal"></p></div></div>
 <div class="discovery" role="status"></div>
@@ -190,13 +194,13 @@
         <div class="catalog">
           <p>We’re a father-daughter team who love making puzzles. Here are two more games to try.</p>
           <div class="shelf">
-            <div class="game-link"><img src="media/meadow-icon.webp" alt="" width="52" height="52" loading="lazy">
+            <div class="game-link"><span class="app-icon meadow-icon" aria-hidden="true"></span>
               <div><strong>Word Meadow</strong>
                 <a href="https://apps.apple.com/us/app/word-meadow/id6761626767" aria-label="Word Meadow on the App Store" target="_blank" rel="noopener noreferrer">App Store ↗</a>
                 <a href="https://play.google.com/store/apps/details?id=com.grobegames.wordmeadow" aria-label="Word Meadow on Google Play" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
               </div>
             </div>
-            <div class="game-link"><img src="media/photon-icon.webp" alt="" width="52" height="52" loading="lazy">
+            <div class="game-link"><span class="app-icon photon-icon" aria-hidden="true"></span>
               <div><strong>Photon Light Quest</strong>
                 <a href="https://apps.apple.com/us/app/photon-light-quest/id6761399241" aria-label="Photon Light Quest on the App Store" target="_blank" rel="noopener noreferrer">App Store ↗</a>
                 <a href="https://play.google.com/store/apps/details?id=com.grobegames.photonquest" aria-label="Photon Light Quest on Google Play" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
@@ -211,4 +215,24 @@
     </div>
   </div>
 </dialog>
-<footer><div class="wrap"><a class="brand" href="./"><img class="identity" src="media/ome-open.webp" width="1000" height="560" alt="One More Escape"></a><nav><a href="escape-rooms/">Room guide</a><a href="./#our-story">Our story</a><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="https://grobegames.com/">Grobe Games ↗</a></nav></div><div class="wrap fine"><span>© 2026 Grobe Games LLC</span><span>Coming early 2027 · iOS &amp; Android</span></div></footer></body></html>
+<footer><div class="wrap"><a class="brand" href="./"><img class="identity" src="media/ome-open.webp" width="1000" height="560" alt="One More Escape"></a><nav><a href="escape-rooms/">Room guide</a><a href="./#our-story">Our story</a><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="https://grobegames.com/">Grobe Games ↗</a></nav></div><div class="wrap fine"><span>© 2026 Grobe Games LLC</span><span>Coming early 2027 · iOS &amp; Android</span></div></footer><dialog id="crew" aria-labelledby="crew-title">
+  <form method="dialog"><button class="close" aria-label="Close invitation">×</button></form>
+  <div class="crew-head"><h2 id="crew-title">Invite <em>your crew</em></h2>
+    <div class="crew-switch"><button aria-label="Previous invitation" data-step="-1">←</button><button aria-label="Next invitation" data-step="1">→</button></div>
+  </div>
+  <div class="admission">
+    <img id="crew-card" width="1200" height="630" alt="">
+    <div class="stub">
+      <div class="stub-copy"><small>One More Escape &nbsp; ✦ &nbsp; Coming early 2027</small><p id="crew-note" aria-live="polite"></p></div>
+      <div class="stub-end" aria-hidden="true"><span class="barcode"></span><span id="crew-code"></span></div>
+    </div>
+  </div>
+  <div class="crew-actions">
+    <button class="gold" id="send-crew"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M6 10H3v11h18V10h-3"/></svg><span>Share invite</span></button>
+    <button id="copy-crew"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 15l6-6m-5-1 4-4a4.24 4.24 0 0 1 6 6l-4 4m-2 2-4 4a4.24 4.24 0 0 1-6-6l4-4"/></svg>Copy link</button>
+  </div>
+  <div class="crew-links"><a id="guest-view">Open as guest ↗</a><a id="save-card" download>Save card ↓</a></div>
+  <div id="crew-feedback" role="status"></div>
+  <textarea id="crew-manual" readonly rows="4" aria-label="Invitation to copy" hidden></textarea>
+</dialog>
+</body></html>

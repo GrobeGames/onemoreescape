@@ -19,7 +19,7 @@ if (one('#snow')) {
   const snow=one('#snow'), motion=one('#motion'), film=one('#teaser'), theater=one('#theater');
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
   let animate = !reduce.matches && !navigator.connection?.saveData;
-  let visible=true;
+  let visible=false;
   // A1 plays once when the hero is visible. Clicking the mark replays just the logo.
   const mark=one('#threshold'), poster=mark.querySelector('img'), surface=mark.querySelector('canvas');
   let paint=null,seconds=0,prior=null,request=0,manual=false;
@@ -66,7 +66,9 @@ if (one('#snow')) {
   function refresh() {
     syncMark();
     if(animate && visible && !document.hidden && !one('dialog[open]')) {
-      if(!snow.src) snow.src=snow.dataset.src;
+      if(!snow.src) snow.src=matchMedia('(max-width: 500px)').matches
+        ? 'media/station-phone.mp4' : matchMedia('(max-width: 1024px)').matches
+        ? 'media/station-mobile.mp4' : snow.dataset.src;
       snow.play().catch(labelMotion);
     } else snow.pause();
   }
@@ -108,12 +110,13 @@ if (one('#snow')) {
   let index=0, roomPaused=reduce.matches || Boolean(navigator.connection?.saveData);
   const cards=escapes.map((story,i)=>{
     const card=document.createElement('button');
+    const image=story.key==='soon'?'media/soon.webp':'media/panels/'+story.key+'.webp';
     card.className='story';
     card.dataset.story=story.key;
     card.setAttribute('aria-label','Preview '+story.title);
     card.setAttribute('aria-haspopup','dialog');
-    card.innerHTML='<img loading="lazy" class="plate" src="media/'+story.key+'.webp" alt="" style="object-position:'+story.focus+'% center">'+
-      '<span class="tag">'+story.tone+'</span>'+titleArt(story)+'<span class="circle" aria-hidden="true">↗</span>';
+    card.innerHTML='<img loading="lazy" class="plate" src="'+image+'" alt="" style="object-position:'+story.focus+'% center">'+
+      '<span class="tag">'+story.tone+'</span>'+titleArt(story).replace('media/titles/','media/marks/')+'<span class="circle" aria-hidden="true">↗</span>';
     one('.gallery').append(card);
     card.onclick=()=>show(i);
     return card;
@@ -123,10 +126,11 @@ if (one('#snow')) {
     roomMotion.setAttribute('aria-label',scene.paused?'Play scene':'Pause scene');
   }
   function playScene(){
-    if(!preview.open || roomPaused || document.hidden){scene.pause();labelScene();return;}
+    if(!preview.open || one('#crew').open || roomPaused || document.hidden){scene.pause();labelScene();return;}
     if(!scene.src)scene.src='media/'+escapes[index].key+'.mp4';
     scene.play().catch(labelScene);
   }
+  one('#crew').addEventListener('crewchange',()=>{refresh();playScene()});
   scene.onpause=scene.onplay=labelScene;
   roomMotion.onclick=()=>{roomPaused=!scene.paused;playScene()};
   reduce.addEventListener('change',()=>{roomPaused=reduce.matches;playScene()});
@@ -136,6 +140,7 @@ if (one('#snow')) {
     index=(i+escapes.length)%escapes.length;
     const s=escapes[index];
     preview.dataset.room=s.key;
+    preview.querySelector('[data-crew]').hidden=s.key==='soon';
     scene.pause();
     scene.removeAttribute('src');
     scene.poster='media/'+s.key+'.webp';
